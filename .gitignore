@@ -1,0 +1,15 @@
+# input slides, pipeline outputs and local Python environments
+data/
+results/
+envs/
+*.svs
+*.zarr
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# HistoQC temporary package-data folders
+.histoqc_pkg_data_tmp*

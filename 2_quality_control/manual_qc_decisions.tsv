@@ -1,0 +1,5 @@
+slide_prefix	decision	note
+TCGA-F4-6704-01Z-00-DX1	REVIEW	red pen over about 28% of the tissue (checked at 0.5 um/px); usable area kept
+TCGA-DM-A0XD-01Z-00-DX1	REVIEW	about 22% of the tissue is a dark out-of-focus smear (removed by HistoQC); usable area kept
+TCGA-D5-6930-01Z-00-DX1	REVIEW	very pale stain on all four sections; the HistoQC tissue detector keeps only the darker tumor cores
+TCGA-DM-A1D7-01Z-00-DX1	PASS	green marker lines cross the tissue and are correctly masked (pen 10%); about 100 mm2 of clean tissue remains
